@@ -1,7 +1,6 @@
 on:
   push:
-    branches:
-      - renovate/**
+    branches: []
   pull_request:
   merge_group:
   workflow_dispatch:
