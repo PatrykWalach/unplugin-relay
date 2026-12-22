@@ -210,7 +210,7 @@ importers:
         specifier: ^0.163.0
         version: 0.163.0
       rollup:
-        specifier: ^3 || ^4.0.0
+        specifier: ^3 || ^4.0.0 || ^5.0.0
         version: 4.71.1
       unplugin:
         specifier: ^3.3.0
